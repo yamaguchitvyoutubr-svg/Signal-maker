@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Symbol Encoder",
+  "description": "A bidirectional converter for symbols: \u0027-\u0027 to \u002700\u0027, \u0027.\u0027 to \u002711\u0027, and \u0027 \u0027 to \u002701\u0027.",
+  "requestFramePermissions": []
+}
